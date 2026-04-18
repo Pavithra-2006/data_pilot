@@ -8,9 +8,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # ---------------- PAGE ----------------
-st.set_page_config(page_title="🚀 Data Pilot", layout="wide")
+st.set_page_config(page_title=" Data Pilot", layout="wide")
 
-st.title("🚀 Data Pilot")
+st.title(" Data Pilot")
 st.write("Navigate your data with AI Analyst")
 
 # ---------------- API ----------------
